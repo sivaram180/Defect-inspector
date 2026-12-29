@@ -1,7 +1,5 @@
 # Defect Inspector — standalone version
 
-This is a standalone rebuild of the Claude Artifact. It keeps the core workflow (multiple product photos, optional known-good reference photo, defect notes, normal/defective/unsure results, refresh, and local inspection history) and replaces Claude-only `window.claude` calls with a small Node.js backend and Gemini vision API.
-
 ## Requirements
 
 - Node.js 20 or newer
